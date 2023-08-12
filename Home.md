@@ -9,9 +9,11 @@ Detailed information and FAQ.
 * Installed packages by Homebrew, they're saved into a Brewfile.
 
 ## How to update the backup to your own:
-Just run `bash backup.sh` to update the backup. It will create a backup of everything listed in the previous section. If you're going to modify the list of packages to install, make sure to remove its dependencies on the different script modules.  
+Just run `bash backup.sh` to update the backup. It will create a backup of everything listed in the previous section. If you're going to modify the list of packages to install, make sure to remove its dependencies on the different script modules. You will need Homebrew to backup your current packages, or you can edit the Brewfile directly.
 
-I recommend to keep the fish shell package as well as its config folder, since that's where the Homebrew path was added. The brew command will not work on the default zsh unless you add it to a .zprofile file first. (if you do, make sure to add it to the backup.sh)
+Be careful removing the fish shell and its config, since it's the only shell in my config that has Homebrew added to the path. If you don't want to use Fish you will have to add Homebrew to your .zprofile.
+
+I always recommend to test the scripts first on a VM, I use [UTM](https://github.com/utmapp/UTM).
 
 ## Default settings changed:
 You can add or remove these changes by editing the preferences.sh module.
