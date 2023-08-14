@@ -5,7 +5,6 @@ Detailed information and FAQ.
 
 * .config folder in your home directory.
 * VSCodium settings.json and installed extensions.
-* Amethyst plist with user preferences.
 * Installed packages by Homebrew, they're saved into a Brewfile.
 
 ## How to update the backup to your own:
