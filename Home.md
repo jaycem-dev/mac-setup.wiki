@@ -1,6 +1,4 @@
-# MacOS Automated Setup Wiki
-
-## How to use with your dotfiles
+# How to use with your dotfiles
 
 **It's always recommended to make a manual backup of your dotfiles.**
 
