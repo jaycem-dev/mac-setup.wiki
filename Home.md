@@ -1,5 +1,7 @@
 # How to use with your dotfiles
 
+This Wiki only applies to this original repo, if you try to use it as a guide with another fork you will probably encounter issues.
+
 **It's always recommended to make a manual backup of your dotfiles.**
 
 > [!IMPORTANT]
