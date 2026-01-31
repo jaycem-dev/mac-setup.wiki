@@ -7,7 +7,7 @@ This Wiki only applies to this original repo, if you try to use it as a guide wi
 1. Clone and delete my dotfiles.
 
 ```sh
-git clone https://github.com/jaycedam/mac-setup.git ~/dev/mac-setup
+git clone https://github.com/jaycem-dev/mac-setup.git ~/dev/mac-setup
 rm -rf ~/dev/mac-setup/dotfiles/*
 ```
 
